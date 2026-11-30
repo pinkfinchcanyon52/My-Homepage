@@ -6,6 +6,7 @@ permalink: /publication/2025-06-01-ipsum-lorem-all-you-need
 excerpt: 'This paper introduces a novel approach to simplifying LLM architectures, demonstrating that Ipsum Lorem techniques can achieve competitive performance with reduced computational costs.'
 date: 2025-06-01
 venue: 'Accepted at COML 2025 - Conference on Machine Learning'
+note: 'Selected for an oral presentation at COML 2025 (top ~1% of submissions)'
 codeurl: 'https://github.com/pinkfinchcanyon52/ipsum-lorem-all-you-need'
 slidesurl: 'http://yourwebsite.com/files/slides-ipsum-lorem.pdf'
 paperurl: 'https://openreview.net/forum?id=example123'
